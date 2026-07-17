@@ -1,0 +1,26 @@
+# API keys and credentials
+.env
+.env.*
+*.env
+
+# YouTube cookies (contains session auth — never commit this)
+www.youtube.com_cookies.txt
+cookies.txt
+*_cookies.txt
+
+# Transcripts and audio output (user-generated, not source)
+*/Transcripts/
+*/MP3s/
+*.mp3
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
